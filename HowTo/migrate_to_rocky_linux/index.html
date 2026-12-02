@@ -1509,8 +1509,8 @@
 <p>Preparation:</p>
 <ul>
 <li>Ensure a stable and reliable internet connection throughout the entire migration process. This is critical for downloading scripts and packages.</li>
-<li>Create a full backup of the system to be migrated.</li>
-<li>Test the recovery procedure to ensure you can restore the system in case of interruption or errors during migration.</li>
+<li><strong>Create a full backup of the system to be migrated.</strong></li>
+<li><strong>Test the recovery procedure to ensure you can restore the system in case of interruption or errors during migration.</strong></li>
 <li>It is recommended to run the migration in a session manager, e.g., tmux.</li>
 </ul>
 </li>
@@ -1518,10 +1518,10 @@
 <p>Download migration scripts:</p>
 <ul>
 <li>For EL8:
-  <div class="highlight"><pre><span></span><code>curl -O https://raw.githubusercontent.com/EuroLinux/rocky-tools/feature/vaulted_migration/migrate2rocky/migrate2rocky.sh
+  <div class="highlight"><pre><span></span><code>curl -O https://raw.githubusercontent.com/EuroLinux/rocky-tools/refs/heads/main/migrate2rocky/migrate2rocky.sh
 </code></pre></div></li>
 <li>For EL9:
-  <div class="highlight"><pre><span></span><code>curl -O https://raw.githubusercontent.com/EuroLinux/rocky-tools/feature/vaulted_migration/migrate2rocky/migrate2rocky9.sh
+  <div class="highlight"><pre><span></span><code>curl -O https://raw.githubusercontent.com/EuroLinux/rocky-tools/refs/heads/main/migrate2rocky/migrate2rocky9.sh
 </code></pre></div></li>
 </ul>
 </li>
@@ -1531,15 +1531,9 @@
 <li>Migrating EuroLinux 8 to RockyLinux 8:
   <div class="highlight"><pre><span></span><code>sudo bash migrate2rocky.sh -r
 </code></pre></div></li>
-<li>Migrating EuroLinux 9.4 to RockyLinux 9.4:<ul>
-<li>If RockyLinux has not yet released version 9.5:
+<li>Migrating EuroLinux 9 to RockyLinux 9:
   <div class="highlight"><pre><span></span><code>sudo bash migrate2rocky9.sh -r
 </code></pre></div></li>
-<li>If RockyLinux has already released version 9.5 or higher:
-  <div class="highlight"><pre><span></span><code>sudo bash migrate2rocky9.sh -rv 9.4
-</code></pre></div></li>
-</ul>
-</li>
 </ul>
 </li>
 </ol>
