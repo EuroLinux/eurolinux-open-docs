@@ -9,11 +9,11 @@
 2. Download migration scripts:
     - For EL8:
       ```
-      curl -O https://raw.githubusercontent.com/EuroLinux/rocky-tools/feature/vaulted_migration/migrate2rocky/migrate2rocky.sh
+      curl -O https://raw.githubusercontent.com/EuroLinux/rocky-tools/refs/heads/main/migrate2rocky/migrate2rocky.sh
       ```
     - For EL9:
       ```
-      curl -O https://raw.githubusercontent.com/EuroLinux/rocky-tools/feature/vaulted_migration/migrate2rocky/migrate2rocky9.sh
+      curl -O  https://raw.githubusercontent.com/EuroLinux/rocky-tools/refs/heads/main/migrate2rocky/migrate2rocky9.sh
       ```
 
 3. Migration:
@@ -25,8 +25,4 @@
         - If RockyLinux has not yet released version 9.5:
           ```
           sudo bash migrate2rocky9.sh -r
-          ```
-        - If RockyLinux has already released version 9.5 or higher:
-          ```
-          sudo bash migrate2rocky9.sh -rv 9.4
           ```
